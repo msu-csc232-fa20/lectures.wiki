@@ -39,3 +39,17 @@ Here, the extra `-o` is known as a command line "switch". The string following t
 ```
 
 Notice we've always used `./` as a prefix to the executable. This is done simply because most operating systems don't have the current directory in the "path" of where to look for executable commands as a safety precaution. In most operating systems, `.` is an alias for the current directory. Thus, `./foo` means execute a program named `foo` that exists in the current directory.
+
+While the above commands are sufficient for compiling source code, often we would like the compiler to do more for us, or take into account certain features of a specific version of C++. This is accomplished using additional command line switches. For example, it would be nice if the compiler could _warn_ us of issues. The `-W` switch is used to generate warnings for us. Following that switch is a level indicator that's used to dictate how many or what type of warnings to consider. As we are learning to develop software, it would be nice to have the compiler give us any and all warnings about our source code. As you might imagine, `all` is the level we desire here, so the additional switch would make compiling look like:
+
+```bash
+g++ -o foo -Wall somefile.cpp
+```
+
+Now, the output of running `g++` will contain any warnings about our source code that we should consider fixing.
+
+Finally (for now), our source code may utilize features from a specific version of C++. To tell `g++` what version to compile against, we use the `-std=...` switch. For example, we may use features that are available only in C++14 and beyond. To tell `g++` this, we would compile our source file as:
+
+```bash
+g++ -o foo -Wall -std=c++14 somefile.cpp
+```
