@@ -1,5 +1,3 @@
-# Compiling Source Files
-
 In this course, we use C++ as the language to explore, develop and understand fundamental data structure such as collections (i.e., `Bags`), lists, stacks, queues, trees, etc. There are myriad IDE's that can facilitate the development of software. For example, some of the more popular ones to date include:
 
 * CLion
